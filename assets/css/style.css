@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: url("../images/dental.jpg") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* REMOVE BLUR */
+.bg {
+  display: none;
+}
+
+
+.card-main {
+  width: 1100px;
+  margin: 70px auto;
+  background: #fff;
+  border-radius: 14px;
+  display: flex;
+  box-shadow: 0 20px 50px rgba(0,0,0,.2);
+  overflow: hidden;
+}
+
+.left {
+  width: 55%;
+  padding: 50px;
+  background: #f4f7f9;
+}
+
+.logo {
+  height: 55px;
+  margin-bottom: 20px;
+}
+
+.left h1 {
+  margin: 0;
+  color: #1b4965;
+}
+
+.subtitle {
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.tagline {
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+.small {
+  color: #555;
+  line-height: 1.6;
+}
+
+.login-features {
+  margin-top: 20px;
+}
+
+.feature-chip {
+  display: inline-block;
+  background: #e8f1f8;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin: 4px;
+  font-size: 13px;
+}
+
+.login-footer {
+  margin-top: 40px;
+  font-size: 13px;
+  color: #666;
+}
+
+.right {
+  width: 45%;
+  padding: 50px;
+}
+
+.login-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.1);
+}
+
+.login-card h3 {
+  margin-top: 0;
+}
+
+.roles {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.role-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #e5e5e5;
+}
+
+.role-btn.active {
+  background: #2b6cb0;
+  color: #fff;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.green-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #1b7f3a;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.green-btn:hover {
+  background: #166b30;
+}
+
+.help {
+  margin-top: 15px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.error {
+  background: #ffdede;
+  padding: 10px;
+  border-radius: 6px;
+  color: #900;
+  margin-bottom: 10px;
+}

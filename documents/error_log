@@ -1,0 +1,157 @@
+[20-Jan-2026 02:52:37 America/Boise] PHP Warning:  move_uploaded_file(../uploads/department_1/website checklist paramedical .xlsx): Failed to open stream: No such file or directory in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 12
+[20-Jan-2026 02:52:37 America/Boise] PHP Warning:  move_uploaded_file(): Unable to move &quot;/tmp/phptpqai8&quot; to &quot;../uploads/department_1/website checklist paramedical .xlsx&quot; in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 12
+[20-Jan-2026 02:54:12 America/Boise] PHP Warning:  move_uploaded_file(../uploads/department_1/website checklist paramedical .xlsx): Failed to open stream: No such file or directory in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 12
+[20-Jan-2026 02:54:12 America/Boise] PHP Warning:  move_uploaded_file(): Unable to move &quot;/tmp/phpAKrTag&quot; to &quot;../uploads/department_1/website checklist paramedical .xlsx&quot; in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 12
+[20-Jan-2026 02:54:12 America/Boise] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'doc_code' in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php:17
+Stack trace:
+#0 /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php(17): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 17
+[20-Jan-2026 02:54:20 America/Boise] PHP Warning:  readfile(../uploads/department_1/website checklist paramedical .xlsx): Failed to open stream: No such file or directory in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 9
+[20-Jan-2026 02:55:17 America/Boise] PHP Warning:  move_uploaded_file(../uploads/department_1/website checklist paramedical .xlsx): Failed to open stream: No such file or directory in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 14
+[20-Jan-2026 02:55:17 America/Boise] PHP Warning:  move_uploaded_file(): Unable to move &quot;/tmp/phpORP958&quot; to &quot;../uploads/department_1/website checklist paramedical .xlsx&quot; in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 14
+[20-Jan-2026 03:00:18 America/Boise] PHP Warning:  readfile(../uploads/department_1/website checklist paramedical .xlsx): Failed to open stream: No such file or directory in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 9
+[20-Jan-2026 21:06:48 America/Boise] PHP Warning:  move_uploaded_file(../uploads/department_1/website checklist paramedical .xlsx): Failed to open stream: No such file or directory in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 12
+[20-Jan-2026 21:06:48 America/Boise] PHP Warning:  move_uploaded_file(): Unable to move &quot;/tmp/phpZk2uwy&quot; to &quot;../uploads/department_1/website checklist paramedical .xlsx&quot; in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 12
+[20-Jan-2026 21:07:03 America/Boise] PHP Warning:  move_uploaded_file(../uploads/department_1/website checklist paramedical .xlsx): Failed to open stream: No such file or directory in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 12
+[20-Jan-2026 21:07:03 America/Boise] PHP Warning:  move_uploaded_file(): Unable to move &quot;/tmp/phpGJruDM&quot; to &quot;../uploads/department_1/website checklist paramedical .xlsx&quot; in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 12
+[20-Jan-2026 21:07:03 America/Boise] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'doc_code' in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php:17
+Stack trace:
+#0 /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php(17): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 17
+[20-Jan-2026 21:07:09 America/Boise] PHP Warning:  readfile(../uploads/department_1/website checklist paramedical .xlsx): Failed to open stream: No such file or directory in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 9
+[20-Jan-2026 22:44:11 America/Boise] PHP Warning:  Undefined array key "file" in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 18
+[20-Jan-2026 22:44:11 America/Boise] PHP Warning:  Trying to access array offset on null in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 18
+[20-Jan-2026 22:44:11 America/Boise] PHP Warning:  Undefined array key "file" in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 21
+[20-Jan-2026 22:44:11 America/Boise] PHP Warning:  Trying to access array offset on null in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 21
+[20-Jan-2026 22:44:15 America/Boise] PHP Warning:  unlink(../uploads/1/697067aba7b77_): No such file or directory in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 16
+[20-Jan-2026 22:44:15 America/Boise] PHP Warning:  Undefined array key "file" in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 18
+[20-Jan-2026 22:44:15 America/Boise] PHP Warning:  Trying to access array offset on null in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 18
+[20-Jan-2026 22:44:15 America/Boise] PHP Warning:  Undefined array key "file" in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 21
+[20-Jan-2026 22:44:15 America/Boise] PHP Warning:  Trying to access array offset on null in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 21
+[20-Jan-2026 22:44:16 America/Boise] PHP Warning:  unlink(../uploads/1/697067af18097_): No such file or directory in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 16
+[20-Jan-2026 22:44:16 America/Boise] PHP Warning:  Undefined array key "file" in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 18
+[20-Jan-2026 22:44:16 America/Boise] PHP Warning:  Trying to access array offset on null in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 18
+[20-Jan-2026 22:44:16 America/Boise] PHP Warning:  Undefined array key "file" in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 21
+[20-Jan-2026 22:44:16 America/Boise] PHP Warning:  Trying to access array offset on null in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 21
+[20-Jan-2026 22:44:17 America/Boise] PHP Warning:  unlink(../uploads/1/697067b081859_): No such file or directory in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 16
+[20-Jan-2026 22:44:17 America/Boise] PHP Warning:  Undefined array key "file" in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 18
+[20-Jan-2026 22:44:17 America/Boise] PHP Warning:  Trying to access array offset on null in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 18
+[20-Jan-2026 22:44:17 America/Boise] PHP Warning:  Undefined array key "file" in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 21
+[20-Jan-2026 22:44:17 America/Boise] PHP Warning:  Trying to access array offset on null in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 21
+[20-Jan-2026 22:44:19 America/Boise] PHP Warning:  unlink(../uploads/1/697067b1e95b5_): No such file or directory in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 16
+[20-Jan-2026 22:44:19 America/Boise] PHP Warning:  Undefined array key "file" in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 18
+[20-Jan-2026 22:44:19 America/Boise] PHP Warning:  Trying to access array offset on null in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 18
+[20-Jan-2026 22:44:19 America/Boise] PHP Warning:  Undefined array key "file" in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 21
+[20-Jan-2026 22:44:19 America/Boise] PHP Warning:  Trying to access array offset on null in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 21
+[20-Jan-2026 22:44:19 America/Boise] PHP Warning:  unlink(../uploads/1/697067b3017a5_): No such file or directory in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 16
+[20-Jan-2026 22:44:19 America/Boise] PHP Warning:  Undefined array key "file" in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 18
+[20-Jan-2026 22:44:19 America/Boise] PHP Warning:  Trying to access array offset on null in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 18
+[20-Jan-2026 22:44:19 America/Boise] PHP Warning:  Undefined array key "file" in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 21
+[20-Jan-2026 22:44:19 America/Boise] PHP Warning:  Trying to access array offset on null in /home3/lpwtbvmy/public_html/dentaldms/documents/reupload.php on line 21
+[20-Jan-2026 22:44:20 America/Boise] PHP Warning:  readfile(../uploads/1/697067b3d818f_): Failed to open stream: No such file or directory in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 15
+[22-Jan-2026 21:04:23 America/Boise] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`lpwtbvmy_dental_dms`.`documents`, CONSTRAINT `documents_ibfk_2` FOREIGN KEY (`directory_id`) REFERENCES `directories` (`id`) ON DELETE SET NULL) in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php:32
+Stack trace:
+#0 /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php(32): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 32
+[22-Jan-2026 21:06:45 America/Boise] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`lpwtbvmy_dental_dms`.`documents`, CONSTRAINT `documents_ibfk_2` FOREIGN KEY (`directory_id`) REFERENCES `directories` (`id`) ON DELETE SET NULL) in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php:37
+Stack trace:
+#0 /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php(37): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 37
+[22-Jan-2026 21:06:58 America/Boise] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`lpwtbvmy_dental_dms`.`documents`, CONSTRAINT `documents_ibfk_2` FOREIGN KEY (`directory_id`) REFERENCES `directories` (`id`) ON DELETE SET NULL) in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php:37
+Stack trace:
+#0 /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php(37): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 37
+[28-Feb-2026 00:05:20 America/Boise] PHP Warning:  Undefined array key "department_id" in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 17
+[28-Feb-2026 00:05:20 America/Boise] PHP Warning:  Undefined array key "id" in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 47
+[28-Feb-2026 00:05:20 America/Boise] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'department_id' cannot be null in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php:41
+Stack trace:
+#0 /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php(41): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 41
+[28-Feb-2026 00:30:08 America/Boise] PHP Warning:  Undefined array key "id" in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 78
+[28-Feb-2026 00:30:08 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php:78) in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 81
+[28-Feb-2026 00:34:23 America/Boise] PHP Warning:  Undefined array key "id" in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 78
+[28-Feb-2026 00:34:23 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php:78) in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 81
+[28-Feb-2026 01:40:21 America/Boise] PHP Warning:  Undefined array key "id" in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 78
+[28-Feb-2026 01:40:21 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php:78) in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 81
+[28-Feb-2026 02:00:40 America/Boise] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 3
+[28-Feb-2026 02:00:40 America/Boise] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home3/lpwtbvmy/public_html/dentaldms/includes/auth.php on line 3
+[28-Feb-2026 02:00:40 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php:2) in /home3/lpwtbvmy/public_html/dentaldms/includes/auth.php on line 7
+[02-Mar-2026 23:42:08 America/Boise] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'doc_code' in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php:54
+Stack trace:
+#0 /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php(54): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php on line 54
+[02-Mar-2026 23:42:12 America/Boise] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'doc_code' in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php:54
+Stack trace:
+#0 /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php(54): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php on line 54
+[02-Mar-2026 23:42:26 America/Boise] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'doc_code' in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php:54
+Stack trace:
+#0 /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php(54): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php on line 54
+[02-Mar-2026 23:42:29 America/Boise] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'doc_code' in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php:54
+Stack trace:
+#0 /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php(54): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php on line 54
+[02-Mar-2026 23:42:57 America/Boise] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'doc_code' in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php:54
+Stack trace:
+#0 /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php(54): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php on line 54
+[03-Mar-2026 00:04:59 America/Boise] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'doc_code' in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php:61
+Stack trace:
+#0 /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php(61): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php on line 61
+[03-Mar-2026 00:05:02 America/Boise] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'doc_code' in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php:61
+Stack trace:
+#0 /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php(61): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php on line 61
+[03-Mar-2026 00:11:39 America/Boise] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'doc_code' in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php:63
+Stack trace:
+#0 /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php(63): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php on line 63
+[03-Mar-2026 00:16:27 America/Boise] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'DOC69a677950c79c_COPY_17725221' for key 'doc_code' in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php:64
+Stack trace:
+#0 /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php(64): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php on line 64
+[03-Mar-2026 00:25:24 America/Boise] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'DOC69a677950c79c_COPY_17725221' for key 'doc_code' in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php:72
+Stack trace:
+#0 /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php(72): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/documents/paste_file.php on line 72
+[16-Mar-2026 02:38:17 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:28 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:30 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:31 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:33 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:33 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:33 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:34 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:34 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:34 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:35 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:35 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:35 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:36 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:36 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:37 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:38 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:38 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:38 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:39 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[16-Mar-2026 02:38:39 America/Boise] PHP Warning:  Undefined variable $publicUrl in /home3/lpwtbvmy/public_html/dentaldms/documents/view.php on line 34
+[18-Mar-2026 00:09:43 America/Boise] PHP Warning:  Undefined variable $deptId in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 11
+[18-Mar-2026 00:09:43 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php:11) in /home3/lpwtbvmy/public_html/dentaldms/documents/upload.php on line 78

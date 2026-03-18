@@ -1,0 +1,12 @@
+[20-Jan-2026 23:43:13 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function requireAnyRole() in /home3/lpwtbvmy/public_html/dentaldms/departments/list.php:7
+Stack trace:
+#0 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/departments/list.php on line 7
+[20-Jan-2026 23:46:06 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function requireAnyRole() in /home3/lpwtbvmy/public_html/dentaldms/departments/list.php:7
+Stack trace:
+#0 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/departments/list.php on line 7
+[20-Jan-2026 23:47:30 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function requireAnyRole() in /home3/lpwtbvmy/public_html/dentaldms/departments/list.php:7
+Stack trace:
+#0 {main}
+  thrown in /home3/lpwtbvmy/public_html/dentaldms/departments/list.php on line 7

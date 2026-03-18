@@ -1,0 +1,16 @@
+[20-Jan-2026 21:44:56 America/Boise] PHP Warning:  Undefined variable $roles in /home3/lpwtbvmy/public_html/dentaldms/users/edit.php on line 167
+[20-Jan-2026 21:44:56 America/Boise] PHP Warning:  foreach() argument must be of type array|object, null given in /home3/lpwtbvmy/public_html/dentaldms/users/edit.php on line 167
+[20-Jan-2026 21:46:04 America/Boise] PHP Warning:  Undefined variable $roles in /home3/lpwtbvmy/public_html/dentaldms/users/edit.php on line 167
+[20-Jan-2026 21:46:04 America/Boise] PHP Warning:  foreach() argument must be of type array|object, null given in /home3/lpwtbvmy/public_html/dentaldms/users/edit.php on line 167
+[20-Jan-2026 23:30:13 America/Boise] PHP Warning:  Undefined variable $roles in /home3/lpwtbvmy/public_html/dentaldms/users/edit.php on line 167
+[20-Jan-2026 23:30:13 America/Boise] PHP Warning:  foreach() argument must be of type array|object, null given in /home3/lpwtbvmy/public_html/dentaldms/users/edit.php on line 167
+[20-Jan-2026 23:41:42 America/Boise] PHP Warning:  Undefined variable $roles in /home3/lpwtbvmy/public_html/dentaldms/users/edit.php on line 167
+[20-Jan-2026 23:41:42 America/Boise] PHP Warning:  foreach() argument must be of type array|object, null given in /home3/lpwtbvmy/public_html/dentaldms/users/edit.php on line 167
+[21-Jan-2026 00:08:59 America/Boise] PHP Warning:  Undefined variable $roles in /home3/lpwtbvmy/public_html/dentaldms/users/edit.php on line 167
+[21-Jan-2026 00:08:59 America/Boise] PHP Warning:  foreach() argument must be of type array|object, null given in /home3/lpwtbvmy/public_html/dentaldms/users/edit.php on line 167
+[22-Jan-2026 22:51:12 America/Boise] PHP Warning:  Undefined variable $roles in /home3/lpwtbvmy/public_html/dentaldms/users/edit.php on line 180
+[22-Jan-2026 22:51:12 America/Boise] PHP Warning:  foreach() argument must be of type array|object, null given in /home3/lpwtbvmy/public_html/dentaldms/users/edit.php on line 180
+[30-Jan-2026 23:42:09 America/Boise] PHP Warning:  Undefined variable $roles in /home3/lpwtbvmy/public_html/dentaldms/users/edit.php on line 180
+[30-Jan-2026 23:42:09 America/Boise] PHP Warning:  foreach() argument must be of type array|object, null given in /home3/lpwtbvmy/public_html/dentaldms/users/edit.php on line 180
+[23-Feb-2026 21:33:40 America/Boise] PHP Warning:  Undefined variable $roles in /home3/lpwtbvmy/public_html/dentaldms/users/edit.php on line 180
+[23-Feb-2026 21:33:40 America/Boise] PHP Warning:  foreach() argument must be of type array|object, null given in /home3/lpwtbvmy/public_html/dentaldms/users/edit.php on line 180
